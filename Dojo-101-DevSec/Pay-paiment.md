@@ -19,4 +19,5 @@ la validité d'un numéro ne veut pas dire que ce numéro existe à la banque
 ## Google pay billing
 
 * Utiliser `consumePurchase` et `completePurchase` si non l'utilisateur peut être remboursé sous 3 jours
+* Attention aux comptes permis dans `test de licence` qui ont des cartes de test.
 
