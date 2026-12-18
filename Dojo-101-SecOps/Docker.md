@@ -33,7 +33,7 @@ flowchart TD
 
 * Scan d'image : [Dive](https://github.com/wagoodman/dive)
 
-* recherche de CVE : [Trivy](https://trivy.dev/latest/)
+* recherche de CVE : [Trivy](https://trivy.dev/docs/latest/guide/)
 
 ## Bonnes pratiques de sécurité
 
@@ -363,7 +363,7 @@ docker compose up -d
 
 ## Scan de sécurité
 
-* [Trivy](https://trivy.dev/latest/)
+* [Trivy](https://trivy.dev/docs/latest/guide/)
 
 ## Aller plus loin
 
